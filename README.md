@@ -149,3 +149,7 @@ and [ovos-skill-bechstein-tales](https://github.com/emkay-voice/ovos-skill-bechs
 
 ## Tags
 #stories #fairytales #folklore #cosquin #lorraine #french #provider
+
+## License
+
+Apache-2.0. Made by [emkay-voice](https://github.com/emkay-voice), maintained by Andreas Lorensen.
