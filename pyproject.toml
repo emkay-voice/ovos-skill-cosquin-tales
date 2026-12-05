@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-cosquin-tales"
-version = "0.2.0a1"
+version = "0.2.0"
 description = "Emmanuel Cosquin's Lorraine folk tales provider for ovos-common-reading-pipeline-plugin. French only, no translation."
 readme = "README.md"
 license = {text = "Apache-2.0"}
