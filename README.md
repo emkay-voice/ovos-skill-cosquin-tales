@@ -1,4 +1,4 @@
-# <img src='story-512.png' card_color='#2BB39A' width='50' height='50' style='vertical-align:bottom'/> Cosquin Tales (provider)
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-cosquin-tales/main/story-512.png' card_color='#2BB39A' width='50' height='50' style='vertical-align:bottom'/> Cosquin Tales (provider)
 
 A *provider* skill for [ovos-common-reading-pipeline-plugin](https://github.com/andlo/ovos-common-reading-pipeline-plugin),
 delivering Emmanuel Cosquin's collection of Lorraine (French regional)
