@@ -8,7 +8,7 @@ full protocol - this skill has no standalone voice interface, it needs
 the pipeline plugin installed and configured to be useful.
 
 The story INDEX (title/anchor per story) is bundled with this package
-(see locale/fr-fr/index.json), built once via scripts/build_index.py -
+(see locale/fr-FR/index.json), built once via scripts/build_index.py -
 browsing/matching needs no internet at all. Internet is only needed when
 actually fetching a specific story's text from Project Gutenberg.
 """
@@ -457,7 +457,7 @@ class CosquinTales(OVOSSkill):
         self._announce_vocabulary()
 
     def _load_index(self):
-        path = os.path.join(os.path.dirname(__file__), "locale", "fr-fr", "index.json")
+        path = os.path.join(os.path.dirname(__file__), "locale", "fr-FR", "index.json")
         if not os.path.isfile(path):
             return {}
         try:

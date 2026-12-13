@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds locale/fr-fr/index.json - a bundled title -> {url, anchor}
+"""Builds locale/fr-FR/index.json - a bundled title -> {url, anchor}
 mapping for Emmanuel Cosquin's "Contes populaires de Lorraine" (Project
 Gutenberg #57892, volume 1 of 2).
 
@@ -56,6 +56,6 @@ def build_index():
 if __name__ == "__main__":
     index = build_index()
     print(f"Built index with {len(index)} stories")
-    with open("locale/fr-fr/index.json", "w", encoding="utf-8") as f:
+    with open("locale/fr-FR/index.json", "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=2, sort_keys=True)
-    print("Wrote locale/fr-fr/index.json")
+    print("Wrote locale/fr-FR/index.json")
