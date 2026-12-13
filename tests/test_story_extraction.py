@@ -47,7 +47,7 @@ def test_extract_book_missing_anchor_is_an_error_for_that_story_only():
 def test_the_index_points_at_the_page_itself_not_a_redirect():
     """/ebooks/57892.html.images answered 302, then 301, then the page:
     three requests for one book."""
-    index = json.loads((Path(__file__).resolve().parents[1] / "locale" / "fr-fr" / "index.json")
+    index = json.loads((Path(__file__).resolve().parents[1] / "locale" / "fr-FR" / "index.json")
                        .read_text(encoding="utf-8"))
     assert {e["url"] for e in index.values()} == {
         "https://www.gutenberg.org/cache/epub/57892/pg57892-images.html"}
